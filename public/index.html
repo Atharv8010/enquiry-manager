@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send an enquiry</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Lora:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>Teak &amp; Lime Studio</strong><a href="admin.html">Owner page</a></header>
+<main class="split">
+  <img class="hero" src="image/Interior.jpg" alt="Write a short description of what the photo shows">
+  <div>
+    <div class="swatches" aria-hidden="true"><i></i><i></i><i></i></div>
+    <h1>Tell us about your space</h1>
+    <p class="lead">Share a few details and we'll get back to you.</p>
+    <form id="form" novalidate>
+      <label for="name">Name</label><input id="name" name="name" autocomplete="name" maxlength="80"><small></small>
+      <label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20"><small></small>
+      <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="120"><small></small>
+      <label for="service">Service</label>
+      <select id="service" name="service"><option value="">Choose a service</option><option>Full home interior</option><option>Modular kitchen</option><option>Living room</option><option>Bedroom</option><option>Office interior</option><option>Consultation</option></select><small></small>
+      <label for="message">Message</label><textarea id="message" name="message" rows="5" maxlength="1000"></textarea><small></small>
+      <button>Send enquiry</button>
+      <p id="note" role="status"></p>
+    </form>
+  </div>
+</main>
+<script src="form.js"></script>
+</body></html>
